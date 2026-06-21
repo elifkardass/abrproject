@@ -1,0 +1,163 @@
+{
+  "uses_upper_db_history": true,
+  "band_model_type": "Pipeline",
+  "exact_model_type": "ExtraTreesClassifier",
+  "band_feature_count": 44,
+  "exact_feature_count": 44,
+  "band_history_feature_count": 27,
+  "exact_history_feature_count": 27,
+  "band_feature_names": [
+    "intensity",
+    "pred_exist_prob",
+    "pred_exist_aux_prob",
+    "pred_exists_final",
+    "pred_latency_raw",
+    "pred_bin_idx",
+    "pred_bin_prob_lt6",
+    "pred_bin_prob_6_7",
+    "pred_bin_prob_7_8",
+    "pred_bin_prob_8_9",
+    "pred_bin_prob_9_10",
+    "pred_bin_prob_ge10",
+    "rms_0_10",
+    "ptp_5_10",
+    "maxabs_5_10",
+    "meanabs_6_10",
+    "auc_abs_0_10",
+    "history_count",
+    "hist_mean_intensity",
+    "hist_max_intensity",
+    "curr_minus_hist_mean_intensity",
+    "hist_mean_pred_exist_prob",
+    "hist_max_pred_exist_prob",
+    "curr_minus_hist_mean_pred_exist_prob",
+    "hist_mean_pred_latency_raw",
+    "hist_max_pred_latency_raw",
+    "curr_minus_hist_mean_pred_latency_raw",
+    "hist_mean_rms_0_10",
+    "hist_max_rms_0_10",
+    "curr_minus_hist_mean_rms_0_10",
+    "hist_mean_ptp_5_10",
+    "hist_max_ptp_5_10",
+    "curr_minus_hist_mean_ptp_5_10",
+    "hist_mean_maxabs_5_10",
+    "hist_max_maxabs_5_10",
+    "curr_minus_hist_mean_maxabs_5_10",
+    "hist_mean_meanabs_6_10",
+    "hist_max_meanabs_6_10",
+    "curr_minus_hist_mean_meanabs_6_10",
+    "hist_mean_auc_abs_0_10",
+    "hist_max_auc_abs_0_10",
+    "curr_minus_hist_mean_auc_abs_0_10",
+    "highest_seen_intensity",
+    "current_drop_from_highest_seen"
+  ],
+  "exact_feature_names": [
+    "intensity",
+    "pred_exist_prob",
+    "pred_exist_aux_prob",
+    "pred_exists_final",
+    "pred_latency_raw",
+    "pred_bin_idx",
+    "pred_bin_prob_lt6",
+    "pred_bin_prob_6_7",
+    "pred_bin_prob_7_8",
+    "pred_bin_prob_8_9",
+    "pred_bin_prob_9_10",
+    "pred_bin_prob_ge10",
+    "rms_0_10",
+    "ptp_5_10",
+    "maxabs_5_10",
+    "meanabs_6_10",
+    "auc_abs_0_10",
+    "history_count",
+    "hist_mean_intensity",
+    "hist_max_intensity",
+    "curr_minus_hist_mean_intensity",
+    "hist_mean_pred_exist_prob",
+    "hist_max_pred_exist_prob",
+    "curr_minus_hist_mean_pred_exist_prob",
+    "hist_mean_pred_latency_raw",
+    "hist_max_pred_latency_raw",
+    "curr_minus_hist_mean_pred_latency_raw",
+    "hist_mean_rms_0_10",
+    "hist_max_rms_0_10",
+    "curr_minus_hist_mean_rms_0_10",
+    "hist_mean_ptp_5_10",
+    "hist_max_ptp_5_10",
+    "curr_minus_hist_mean_ptp_5_10",
+    "hist_mean_maxabs_5_10",
+    "hist_max_maxabs_5_10",
+    "curr_minus_hist_mean_maxabs_5_10",
+    "hist_mean_meanabs_6_10",
+    "hist_max_meanabs_6_10",
+    "curr_minus_hist_mean_meanabs_6_10",
+    "hist_mean_auc_abs_0_10",
+    "hist_max_auc_abs_0_10",
+    "curr_minus_hist_mean_auc_abs_0_10",
+    "highest_seen_intensity",
+    "current_drop_from_highest_seen"
+  ],
+  "exact_top_features": [
+    {
+      "feature": "intensity",
+      "importance": 0.06259721879327268
+    },
+    {
+      "feature": "curr_minus_hist_mean_intensity",
+      "importance": 0.05300051475463235
+    },
+    {
+      "feature": "current_drop_from_highest_seen",
+      "importance": 0.04148135337491102
+    },
+    {
+      "feature": "ptp_5_10",
+      "importance": 0.03842366604099563
+    },
+    {
+      "feature": "pred_latency_raw",
+      "importance": 0.03568319742695265
+    },
+    {
+      "feature": "maxabs_5_10",
+      "importance": 0.032438996720484795
+    },
+    {
+      "feature": "pred_bin_prob_7_8",
+      "importance": 0.03242081333204719
+    },
+    {
+      "feature": "meanabs_6_10",
+      "importance": 0.031787072651913474
+    },
+    {
+      "feature": "pred_exist_prob",
+      "importance": 0.03080034078590017
+    },
+    {
+      "feature": "rms_0_10",
+      "importance": 0.030654339529294625
+    },
+    {
+      "feature": "auc_abs_0_10",
+      "importance": 0.029599498345911694
+    },
+    {
+      "feature": "pred_bin_prob_8_9",
+      "importance": 0.02927213027311553
+    },
+    {
+      "feature": "pred_exist_aux_prob",
+      "importance": 0.02883000777302385
+    },
+    {
+      "feature": "pred_bin_prob_6_7",
+      "importance": 0.025275695129461227
+    },
+    {
+      "feature": "pred_bin_prob_9_10",
+      "importance": 0.022783972902218595
+    }
+  ]
+}

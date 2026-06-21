@@ -1,0 +1,9 @@
+venv/
+venv39/
+.venv/
+.venv39/
+*.csv
+*.joblib
+__pycache__/
+*.pyc
+.DS_Store

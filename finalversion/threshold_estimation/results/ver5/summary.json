@@ -1,0 +1,306 @@
+{
+  "version": "ver5",
+  "band_stage": {
+    "rows": 2659,
+    "accuracy": 0.905603610379842,
+    "balanced_accuracy": 0.9067851091271132,
+    "macro_f1": 0.8925350792795016,
+    "weighted_f1": 0.9060734824762654,
+    "labels": [
+      "diff_0_25",
+      "diff_30_60",
+      "diff_65_plus"
+    ]
+  },
+  "exact_lowband_stage": {
+    "rows": 2659,
+    "valid_rows": 1266,
+    "valid_prediction_coverage": 0.4761188416698007,
+    "exact_accuracy": 0.518957345971564,
+    "within_5db": 0.7993680884676145,
+    "within_10db": 0.9557661927330173,
+    "mae": 3.740126382306477,
+    "labels": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ]
+  },
+  "threshold_stage": {
+    "rows": 453,
+    "exact_accuracy": 0.37527593818984545,
+    "within_5db": 0.6777041942604857,
+    "within_10db": 0.847682119205298,
+    "mae": 7.28476821192053,
+    "reached_lowband_rate": 0.9955849889624724,
+    "fallback_rate": 0.004415011037527594,
+    "bracket_rate": 0.0,
+    "steps_used_mean": 1.9977924944812362
+  },
+  "threshold_error": {
+    "counts": [
+      {
+        "threshold_error_db": -55,
+        "count": 1
+      },
+      {
+        "threshold_error_db": -40,
+        "count": 2
+      },
+      {
+        "threshold_error_db": -30,
+        "count": 4
+      },
+      {
+        "threshold_error_db": -25,
+        "count": 4
+      },
+      {
+        "threshold_error_db": -20,
+        "count": 13
+      },
+      {
+        "threshold_error_db": -15,
+        "count": 12
+      },
+      {
+        "threshold_error_db": -10,
+        "count": 46
+      },
+      {
+        "threshold_error_db": -5,
+        "count": 83
+      },
+      {
+        "threshold_error_db": 0,
+        "count": 170
+      },
+      {
+        "threshold_error_db": 5,
+        "count": 54
+      },
+      {
+        "threshold_error_db": 10,
+        "count": 31
+      },
+      {
+        "threshold_error_db": 15,
+        "count": 5
+      },
+      {
+        "threshold_error_db": 20,
+        "count": 5
+      },
+      {
+        "threshold_error_db": 25,
+        "count": 6
+      },
+      {
+        "threshold_error_db": 30,
+        "count": 7
+      },
+      {
+        "threshold_error_db": 35,
+        "count": 2
+      },
+      {
+        "threshold_error_db": 40,
+        "count": 2
+      },
+      {
+        "threshold_error_db": 45,
+        "count": 3
+      },
+      {
+        "threshold_error_db": 60,
+        "count": 1
+      },
+      {
+        "threshold_error_db": 80,
+        "count": 1
+      },
+      {
+        "threshold_error_db": 90,
+        "count": 1
+      }
+    ],
+    "counts_common": {
+      "-10": 46,
+      "-5": 83,
+      "0": 170,
+      "5": 54,
+      "10": 31
+    },
+    "negative_ratio": 0.36423841059602646,
+    "positive_ratio": 0.26048565121412803,
+    "zero_ratio": 0.37527593818984545,
+    "negative_abs_mean": 10.121212121212121,
+    "positive_abs_mean": 13.813559322033898
+  },
+  "feature_usage": {
+    "uses_upper_db_history": true,
+    "band_model_type": "Pipeline",
+    "exact_model_type": "ExtraTreesClassifier",
+    "band_feature_count": 44,
+    "exact_feature_count": 44,
+    "band_history_feature_count": 27,
+    "exact_history_feature_count": 27,
+    "band_feature_names": [
+      "intensity",
+      "pred_exist_prob",
+      "pred_exist_aux_prob",
+      "pred_exists_final",
+      "pred_latency_raw",
+      "pred_bin_idx",
+      "pred_bin_prob_lt6",
+      "pred_bin_prob_6_7",
+      "pred_bin_prob_7_8",
+      "pred_bin_prob_8_9",
+      "pred_bin_prob_9_10",
+      "pred_bin_prob_ge10",
+      "rms_0_10",
+      "ptp_5_10",
+      "maxabs_5_10",
+      "meanabs_6_10",
+      "auc_abs_0_10",
+      "history_count",
+      "hist_mean_intensity",
+      "hist_max_intensity",
+      "curr_minus_hist_mean_intensity",
+      "hist_mean_pred_exist_prob",
+      "hist_max_pred_exist_prob",
+      "curr_minus_hist_mean_pred_exist_prob",
+      "hist_mean_pred_latency_raw",
+      "hist_max_pred_latency_raw",
+      "curr_minus_hist_mean_pred_latency_raw",
+      "hist_mean_rms_0_10",
+      "hist_max_rms_0_10",
+      "curr_minus_hist_mean_rms_0_10",
+      "hist_mean_ptp_5_10",
+      "hist_max_ptp_5_10",
+      "curr_minus_hist_mean_ptp_5_10",
+      "hist_mean_maxabs_5_10",
+      "hist_max_maxabs_5_10",
+      "curr_minus_hist_mean_maxabs_5_10",
+      "hist_mean_meanabs_6_10",
+      "hist_max_meanabs_6_10",
+      "curr_minus_hist_mean_meanabs_6_10",
+      "hist_mean_auc_abs_0_10",
+      "hist_max_auc_abs_0_10",
+      "curr_minus_hist_mean_auc_abs_0_10",
+      "highest_seen_intensity",
+      "current_drop_from_highest_seen"
+    ],
+    "exact_feature_names": [
+      "intensity",
+      "pred_exist_prob",
+      "pred_exist_aux_prob",
+      "pred_exists_final",
+      "pred_latency_raw",
+      "pred_bin_idx",
+      "pred_bin_prob_lt6",
+      "pred_bin_prob_6_7",
+      "pred_bin_prob_7_8",
+      "pred_bin_prob_8_9",
+      "pred_bin_prob_9_10",
+      "pred_bin_prob_ge10",
+      "rms_0_10",
+      "ptp_5_10",
+      "maxabs_5_10",
+      "meanabs_6_10",
+      "auc_abs_0_10",
+      "history_count",
+      "hist_mean_intensity",
+      "hist_max_intensity",
+      "curr_minus_hist_mean_intensity",
+      "hist_mean_pred_exist_prob",
+      "hist_max_pred_exist_prob",
+      "curr_minus_hist_mean_pred_exist_prob",
+      "hist_mean_pred_latency_raw",
+      "hist_max_pred_latency_raw",
+      "curr_minus_hist_mean_pred_latency_raw",
+      "hist_mean_rms_0_10",
+      "hist_max_rms_0_10",
+      "curr_minus_hist_mean_rms_0_10",
+      "hist_mean_ptp_5_10",
+      "hist_max_ptp_5_10",
+      "curr_minus_hist_mean_ptp_5_10",
+      "hist_mean_maxabs_5_10",
+      "hist_max_maxabs_5_10",
+      "curr_minus_hist_mean_maxabs_5_10",
+      "hist_mean_meanabs_6_10",
+      "hist_max_meanabs_6_10",
+      "curr_minus_hist_mean_meanabs_6_10",
+      "hist_mean_auc_abs_0_10",
+      "hist_max_auc_abs_0_10",
+      "curr_minus_hist_mean_auc_abs_0_10",
+      "highest_seen_intensity",
+      "current_drop_from_highest_seen"
+    ],
+    "exact_top_features": [
+      {
+        "feature": "intensity",
+        "importance": 0.06259721879327268
+      },
+      {
+        "feature": "curr_minus_hist_mean_intensity",
+        "importance": 0.05300051475463235
+      },
+      {
+        "feature": "current_drop_from_highest_seen",
+        "importance": 0.04148135337491102
+      },
+      {
+        "feature": "ptp_5_10",
+        "importance": 0.03842366604099563
+      },
+      {
+        "feature": "pred_latency_raw",
+        "importance": 0.03568319742695265
+      },
+      {
+        "feature": "maxabs_5_10",
+        "importance": 0.032438996720484795
+      },
+      {
+        "feature": "pred_bin_prob_7_8",
+        "importance": 0.03242081333204719
+      },
+      {
+        "feature": "meanabs_6_10",
+        "importance": 0.031787072651913474
+      },
+      {
+        "feature": "pred_exist_prob",
+        "importance": 0.03080034078590017
+      },
+      {
+        "feature": "rms_0_10",
+        "importance": 0.030654339529294625
+      },
+      {
+        "feature": "auc_abs_0_10",
+        "importance": 0.029599498345911694
+      },
+      {
+        "feature": "pred_bin_prob_8_9",
+        "importance": 0.02927213027311553
+      },
+      {
+        "feature": "pred_exist_aux_prob",
+        "importance": 0.02883000777302385
+      },
+      {
+        "feature": "pred_bin_prob_6_7",
+        "importance": 0.025275695129461227
+      },
+      {
+        "feature": "pred_bin_prob_9_10",
+        "importance": 0.022783972902218595
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "counts": [
+    {
+      "threshold_error_db": -55,
+      "count": 1
+    },
+    {
+      "threshold_error_db": -40,
+      "count": 2
+    },
+    {
+      "threshold_error_db": -30,
+      "count": 4
+    },
+    {
+      "threshold_error_db": -25,
+      "count": 4
+    },
+    {
+      "threshold_error_db": -20,
+      "count": 13
+    },
+    {
+      "threshold_error_db": -15,
+      "count": 12
+    },
+    {
+      "threshold_error_db": -10,
+      "count": 46
+    },
+    {
+      "threshold_error_db": -5,
+      "count": 83
+    },
+    {
+      "threshold_error_db": 0,
+      "count": 170
+    },
+    {
+      "threshold_error_db": 5,
+      "count": 54
+    },
+    {
+      "threshold_error_db": 10,
+      "count": 31
+    },
+    {
+      "threshold_error_db": 15,
+      "count": 5
+    },
+    {
+      "threshold_error_db": 20,
+      "count": 5
+    },
+    {
+      "threshold_error_db": 25,
+      "count": 6
+    },
+    {
+      "threshold_error_db": 30,
+      "count": 7
+    },
+    {
+      "threshold_error_db": 35,
+      "count": 2
+    },
+    {
+      "threshold_error_db": 40,
+      "count": 2
+    },
+    {
+      "threshold_error_db": 45,
+      "count": 3
+    },
+    {
+      "threshold_error_db": 60,
+      "count": 1
+    },
+    {
+      "threshold_error_db": 80,
+      "count": 1
+    },
+    {
+      "threshold_error_db": 90,
+      "count": 1
+    }
+  ],
+  "counts_common": {
+    "-10": 46,
+    "-5": 83,
+    "0": 170,
+    "5": 54,
+    "10": 31
+  },
+  "negative_ratio": 0.36423841059602646,
+  "positive_ratio": 0.26048565121412803,
+  "zero_ratio": 0.37527593818984545,
+  "negative_abs_mean": 10.121212121212121,
+  "positive_abs_mean": 13.813559322033898
+}

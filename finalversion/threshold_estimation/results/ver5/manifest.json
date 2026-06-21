@@ -1,0 +1,11 @@
+{
+  "version": "ver5",
+  "results_dir": "/Users/elifk/Desktop/abrproje 3/finalversion/threshold_estimation/results/ver5",
+  "files": [
+    "summary.json",
+    "band_confusion_matrix.json",
+    "exact_confusion_matrix.json",
+    "threshold_error_counts.json",
+    "feature_summary.json"
+  ]
+}
